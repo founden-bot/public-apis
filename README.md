@@ -2344,6 +2344,7 @@ API | Description | Auth | HTTPS | CORS |
 | [TextKit](https://jointextkit.com/docs) | Send and receive SMS, verify phones and buy US and Canada numbers; free sandbox | `apiKey` | Yes | No |
 | [Veriphone](https://veriphone.io) | Phone number validation & carrier lookup | `apiKey` | Yes | Yes |
 | [VeriRoute Intel](https://verirouteintel.com) | CNAM caller ID, carrier/LRN lookup and spam scoring for North American phone numbers | `apiKey` | Yes | Unknown |
+| [InternationalCall Dialing Codes](https://internationalcall.co/call/international-dialing-codes) | Calling code, example numbers and trunk-prefix rule for 241 countries, as JSON or CSV | No | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 <br >
